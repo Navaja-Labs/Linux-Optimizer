@@ -123,7 +123,7 @@ Se o Java 21 estiver ausente, o bootstrap baixa o Temurin JDK 21 e verifica o SH
 Clone o repositório:
 
 ```bash
-git clone https://github.com/Fan-Made-Organization/Linux-Optimizer.git
+git clone https://github.com/Navaja-Labs/Linux-Optimizer.git
 cd Linux-Optimizer
 ```
 
