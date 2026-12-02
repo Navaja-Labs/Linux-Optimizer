@@ -300,7 +300,7 @@ La idea es que puedas clonar el repositorio y arrancar el programa sin configura
 Abre una terminal en Linux y ejecuta:
 
 ```bash
-git clone https://github.com/Fan-Made-Organization/Linux-Optimizer.git
+git clone https://github.com/Navaja-Labs/Linux-Optimizer.git
 cd Linux-Optimizer
 bash scripts/launch.sh
 ```
